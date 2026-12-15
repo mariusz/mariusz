@@ -7,9 +7,5 @@ and the small details that make software feel good.
 
 Find me literally everywhere: 
 
-- [Website](https://mariusz.cc)
-- [Writing](https://writing.mariusz.cc)
-- [LinkedIn](https://www.linkedin.com/in/mariuszciesla)
-- [Twitter](https://x.com/dotmariusz)
-- [Mastodon](https://mastodon.design/@mariusz)
-- [Bluesky](https://bsky.app/profile/mariusz.cc)
+[Website](https://mariusz.cc) • [Writing](https://writing.mariusz.cc)
+[LinkedIn](https://www.linkedin.com/in/mariuszciesla) • [Twitter](https://x.com/dotmariusz) • [Mastodon](https://mastodon.design/@mariusz) • [Bluesky](https://bsky.app/profile/mariusz.cc)
